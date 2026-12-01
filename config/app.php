@@ -15,6 +15,9 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    // Herkese açık demo: giriş sayfasında demo hesapları göster.
+    'demo_login' => (bool) env('APP_DEMO_LOGIN', false),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment
